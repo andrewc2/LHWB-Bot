@@ -16,7 +16,7 @@
     "@lhwb/framework": "*",
     "@lhwb/shared": "*",
     "discord-api-types": "^0.38.49",
-    "discord.js": "^14.26.2",
+    "discord.js": "^14.28.1",
     "winston": "^3.19.0"
   }
 }
