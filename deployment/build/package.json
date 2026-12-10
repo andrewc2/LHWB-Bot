@@ -12,7 +12,7 @@
     "@actions/github": "^9.0.0",
     "discord-api-types": "^0.38.44",
     "discord.js": "^14.28.1",
-    "glob": "^13.0.6",
+    "glob": "^15.0.3",
     "lodash": "^4.18.1"
   }
 }
